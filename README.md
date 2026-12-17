@@ -29,11 +29,11 @@ Building projects, learning new technologies, and solving real-world problems wi
 - 🛠️ Learning by building practical projects.
 - 📚 Always exploring new tools and technologies.
 
-## 💻 Technical Skills
+## 🛠️ Tech Stack & Tools
 
-<p>
-<img src="https://skillicons.dev/icons?i=java,html,css,javascript,git,github,vscode" />
-</p>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=java,html,css,javascript,python,mysql,git,github,vscode"/>
+  </p>
 
 ## 🚀 My Projects
 
